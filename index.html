@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Original Source URL Extractor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Original Source URL Extractor</h1>
+            <p>Extract unique originalSourceUrl from document.surfaces[].images</p>
+        </header>
+
+        <div class="input-section">
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="Enter JSON URL containing document.surfaces[].images structure"
+            >
+            <button id="fetchBtn" onclick="fetchData()">Fetch Data</button>
+        </div>
+
+        <div class="controls">
+            <button id="toggleView" onclick="toggleView()">Switch to Raw JSON</button>
+            <button id="clearBtn" onclick="clearData()">Clear</button>
+            <div class="url-count" id="urlCount"></div>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading data...</p>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+
+        <div id="dataContainer" class="data-container">
+            <div id="formattedView" class="formatted-view"></div>
+            <pre id="rawView" class="raw-view hidden"><code></code></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
